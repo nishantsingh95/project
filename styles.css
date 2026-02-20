@@ -1,0 +1,17 @@
+/* Basic custom styles layered on top of Tailwind.
+ * Keep this file minimal to preserve performance. */
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  font-family: 'Inter', system-ui, -apple-system, BlinkMacSystemFont,
+    'Segoe UI', sans-serif;
+}
+
+/* Simple animation for mobile menu */
+#mobile-menu {
+  transform-origin: top;
+}
+

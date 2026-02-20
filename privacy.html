@@ -1,0 +1,230 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta
+      name="description"
+      content="Privacy Policy page for the Front Development Test implementation."
+    />
+    <title>Privacy Policy - Front Development Test</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap"
+      rel="stylesheet"
+    />
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link rel="stylesheet" href="./styles.css" />
+  </head>
+  <body class="bg-slate-50 text-slate-900 antialiased">
+    <div class="min-h-screen flex flex-col">
+      <header
+        class="sticky top-0 z-30 bg-white/80 backdrop-blur border-b border-slate-200"
+      >
+        <div
+          class="max-w-5xl mx-auto px-4 sm:px-6 lg:px-8 flex items-center justify-between h-16"
+        >
+          <a
+            href="./index.html"
+            class="inline-flex items-center gap-2 font-semibold tracking-tight text-slate-900"
+          >
+            <span
+              class="h-8 w-8 rounded-lg bg-cyan-500 text-white flex items-center justify-center text-sm font-bold shadow-sm"
+              >FD</span
+            >
+            <span class="hidden sm:inline">Front Development Test</span>
+          </a>
+
+          <nav class="hidden md:flex items-center gap-8 text-sm font-medium">
+            <a
+              href="./index.html"
+              class="text-slate-600 hover:text-cyan-600 transition-colors"
+              >Home</a
+            >
+            <a
+              href="./disclaimer.html"
+              class="text-slate-600 hover:text-cyan-600 transition-colors"
+              >Disclaimer</a
+            >
+            <a href="./privacy.html" class="text-cyan-600">Privacy Policy</a>
+          </nav>
+
+          <button
+            id="mobile-menu-button"
+            class="inline-flex md:hidden items-center justify-center rounded-full border border-slate-300 bg-white p-2 text-slate-700 hover:bg-slate-50"
+            aria-label="Open navigation"
+            aria-expanded="false"
+          >
+            <span class="sr-only">Toggle navigation</span>
+            <svg
+              class="h-5 w-5"
+              viewBox="0 0 24 24"
+              fill="none"
+              stroke="currentColor"
+              stroke-width="2"
+              stroke-linecap="round"
+              stroke-linejoin="round"
+            >
+              <path d="M4 6h16M4 12h16M4 18h16" />
+            </svg>
+          </button>
+        </div>
+
+        <nav
+          id="mobile-menu"
+          class="md:hidden origin-top scale-y-0 transform border-t border-slate-200 bg-white px-4 pb-4 pt-2 text-sm font-medium shadow-sm transition-transform"
+        >
+          <a
+            href="./index.html"
+            class="block rounded-lg px-3 py-2 text-slate-700 hover:bg-slate-50"
+            >Home</a
+          >
+          <a
+            href="./disclaimer.html"
+            class="block rounded-lg px-3 py-2 text-slate-700 hover:bg-slate-50"
+            >Disclaimer</a
+          >
+          <a
+            href="./privacy.html"
+            class="block rounded-lg px-3 py-2 text-cyan-600"
+            >Privacy Policy</a
+          >
+        </nav>
+      </header>
+
+      <main class="flex-1">
+        <section class="bg-gradient-to-b from-sky-50 to-slate-50 border-b border-slate-200">
+          <div class="max-w-5xl mx-auto px-4 sm:px-6 lg:px-8 py-10 sm:py-14">
+            <p
+              class="inline-flex items-center rounded-full bg-sky-100 px-3 py-1 text-xs font-semibold uppercase tracking-wide text-sky-700"
+            >
+              Legal
+            </p>
+            <h1
+              class="mt-4 text-3xl sm:text-4xl font-bold tracking-tight text-slate-900"
+            >
+              Privacy Policy
+            </h1>
+            <p class="mt-3 max-w-2xl text-sm sm:text-base text-slate-600">
+              This privacy policy is a sample document created to complement the
+              provided Figma design. It describes how a production application
+              might communicate data‑handling practices to its users.
+            </p>
+          </div>
+        </section>
+
+        <section class="py-10 sm:py-14">
+          <div class="max-w-3xl mx-auto px-4 sm:px-6 lg:px-8 text-sm sm:text-base leading-relaxed text-slate-700">
+            <h2 class="text-lg sm:text-xl font-semibold text-slate-900">
+              1. Introduction
+            </h2>
+            <p class="mt-3">
+              For the purposes of this front‑end test, no real personal data is
+              collected, stored, or processed through this website. Any forms,
+              inputs, or interactive elements are purely illustrative and are
+              not connected to a live backend service.
+            </p>
+
+            <h2 class="mt-8 text-lg sm:text-xl font-semibold text-slate-900">
+              2. Information you may provide
+            </h2>
+            <p class="mt-3">
+              In a production environment, users might provide information such
+              as their name, email address, or contact details when submitting a
+              form. In this implementation, those fields either do not submit
+              data or are wired to client‑side handlers only, strictly for
+              demonstration purposes.
+            </p>
+
+            <h2 class="mt-8 text-lg sm:text-xl font-semibold text-slate-900">
+              3. Automatically collected information
+            </h2>
+            <p class="mt-3">
+              Modern websites often collect technical information such as IP
+              addresses, browser type, and device identifiers to improve
+              performance and security. This demo does not actively collect or
+              persist such information. However, standard web server logs or
+              hosting provider analytics may still apply depending on how the
+              page is deployed.
+            </p>
+
+            <h2 class="mt-8 text-lg sm:text-xl font-semibold text-slate-900">
+              4. Cookies and tracking technologies
+            </h2>
+            <p class="mt-3">
+              No custom cookies or third‑party tracking scripts (such as
+              analytics or advertising pixels) have been added to this
+              implementation in order to keep the page lightweight and focused
+              on layout and responsiveness.
+            </p>
+
+            <h2 class="mt-8 text-lg sm:text-xl font-semibold text-slate-900">
+              5. Data security
+            </h2>
+            <p class="mt-3">
+              In a real application, appropriate technical and organisational
+              measures would be implemented to protect any personal data that
+              is processed. Since this page is purely a front‑end exercise, no
+              additional security measures are required beyond the hosting
+              platform's defaults.
+            </p>
+
+            <h2 class="mt-8 text-lg sm:text-xl font-semibold text-slate-900">
+              6. Your rights
+            </h2>
+            <p class="mt-3">
+              Applicable data‑protection legislation may provide individuals
+              with rights such as access, rectification, deletion, or
+              restriction of processing. If this were a production deployment,
+              contact details for exercising those rights would be provided
+              here. For this assessment, no real data is processed and these
+              rights are not engaged.
+            </p>
+
+            <h2 class="mt-8 text-lg sm:text-xl font-semibold text-slate-900">
+              7. Changes to this policy
+            </h2>
+            <p class="mt-3">
+              This privacy policy may be updated to reflect changes to the
+              design or to demonstrate alternative content structures. Any
+              significant visual or structural changes will be reflected in the
+              accompanying Figma file and front‑end implementation.
+            </p>
+
+            <p class="mt-10 text-xs text-slate-500">
+              Last updated:
+              <span id="last-updated-privacy">19 February 2026</span>
+            </p>
+          </div>
+        </section>
+      </main>
+
+      <footer class="mt-auto border-t border-slate-200 bg-white">
+        <div
+          class="max-w-5xl mx-auto px-4 sm:px-6 lg:px-8 py-6 flex flex-col gap-3 sm:flex-row sm:items-center sm:justify-between"
+        >
+          <p class="text-xs sm:text-sm text-slate-500">
+            &copy; <span id="current-year"></span> Front Development Test. All
+            rights reserved.
+          </p>
+          <div class="flex flex-wrap gap-4 text-xs sm:text-sm text-slate-500">
+            <a
+              href="./disclaimer.html"
+              class="hover:text-cyan-600 transition-colors"
+              >Disclaimer</a
+            >
+            <a
+              href="./privacy.html"
+              class="hover:text-cyan-600 transition-colors"
+              >Privacy Policy</a
+            >
+          </div>
+        </div>
+      </footer>
+    </div>
+
+    <script src="./main.js" defer></script>
+  </body>
+</html>
+
